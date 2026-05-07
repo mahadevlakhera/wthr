@@ -1,0 +1,85 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(to right, #41515e, #445d1a);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  color: #333;
+}
+
+/* App container */
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Weather card */
+.weather-card {
+  background: rgba(177, 33, 162, 0.434);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+  color: #431111;
+  box-shadow: 0 8px 20px rgba(112, 94, 94, 0.25);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Input and button */
+input[type="text"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  width: 200px;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #6de44d;
+  color: #804141;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #331f39;
+}
+
+/* Weather info */
+.weather-card h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.weather-card h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.weather-card p {
+  font-size: 18px;
+  text-transform: capitalize;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
